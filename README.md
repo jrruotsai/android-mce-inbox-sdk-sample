@@ -146,7 +146,7 @@ if (!accepted) {
 - `key` 要與 MCE 發送名單使用的 Contact Key 相同。
 - **登出時不需要清除 Contact Key。** 清掉畫面上的通知即可，下一位客戶登入時再更新。
 - **`registerForRegistrationEvents()` 不是必要函式。** 設定 Contact Key 後，SDK 會自動處理註冊，[失敗時也會自行重試](https://salesforce-marketingcloud.github.io/MarketingCloudSDK-Android/sdk-implementation/device-contact-registration.html)，App 不需要重新註冊。
-- 這個監聽可用於除錯或觀察註冊資料變更。範例用回呼內的註冊資料核對目前登入者的 Contact Key，再銜接 Inbox 讀取；它不代表 MCE 伺服器已完成註冊或 Inbox 歸戶。若不使用，需由 App 既有登入與通知中心流程在 SDK 就緒且身分核對後執行讀取，仍須驗證每封訊息歸屬。
+- 這個監聽可用於除錯或觀察註冊資料變更。範例用回呼內的註冊資料核對目前登入者的 Contact Key，再銜接 Inbox 讀取；若不使用，需由 App 既有登入與通知中心流程在 SDK 就緒且身分核對後執行讀取，仍須驗證每封訊息歸屬。
 
 <a id="push"></a>
 ## 4　接收推播

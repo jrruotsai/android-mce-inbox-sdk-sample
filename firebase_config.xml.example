@@ -1,0 +1,7 @@
+<resources>
+    <!-- Copy to app/src/main/res/values/firebase_config.xml and supply Android application settings locally. -->
+    <string name="google_app_id" translatable="false"></string>
+    <string name="google_api_key" translatable="false"></string>
+    <string name="project_id" translatable="false"></string>
+    <string name="gcm_defaultSenderId" translatable="false"></string>
+</resources>
